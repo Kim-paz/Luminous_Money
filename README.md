@@ -1,8 +1,13 @@
 # Luminous_Money
-A whitepaper for Luminous Money, a complementary currency tackling the flaws of debt-based fiat. Integrating Silvio Gesell’s demurrage with evolutionary signaling, it converts monetary decay into persistent reputation points to reward non-market reciprocity and community honor.
+Luminous Money is a whitepaper proposing a new complementary currency designed to address the structural limitations of debt-based fiat money.
 
----
+Conventional money efficiently allocates scarce resources but often fails to recognize care, volunteering, knowledge sharing, environmental stewardship, and other forms of reciprocity that sustain communities. As automation and artificial intelligence expand, these non-market contributions are likely to become even more important.
 
+Luminous Money combines Silvio Gesell's theory of demurrage with evolutionary signaling theory to create a monetary framework where monetary decay is transformed into persistent social reputation. Instead of rewarding accumulation alone, it seeks to reward cooperation, reciprocity, and public contribution.
+
+Rather than replacing existing money, Luminous Money proposes a complementary value system that records and incentivizes social contribution while encouraging circulation over hoarding. The project explores whether money can function not only as a medium of exchange but also as a medium of trust, reputation, and community honor.
+
+This repository contains the whitepaper, related documents, and ongoing research for the Luminous Money project. The project is intended as an open invitation for discussion, criticism, and collaboration toward new forms of economic coordination in the age of AI and ecological transition.
 ## 📄 Core Documents (Whitepapers & Proposals)
 
 We provide our complete research, architecture, and framework in English. You can read or download the full papers directly below:
